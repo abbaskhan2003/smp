@@ -1,0 +1,10 @@
+﻿Tool,What It Does
+send_connection_request,Sends connection request with optional message
+comment_on_post,Comments on any post by URL
+find_prospects,Advanced people search with filters
+get_profile_details,Scrapes full profile data
+update_profile,"Updates headline, about, location"
+analyze_profile,Scores profile + gives suggestions
+get_feed,Gets recent feed posts
+create_post,Creates new posts (with optional image)
+get_rate_limit_status,Shows remaining actions

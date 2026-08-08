@@ -1,0 +1,15 @@
+AI Agent
+   │
+   ▼
+MCP Server (Node.js + Playwright)
+   │
+   ├── Session Manager (persistent browser contexts)
+   ├── Anti-Detection Layer (stealth, human-like behavior)
+   ├── Rate Limiter (randomized delays)
+   ├── LinkedIn Page Objects (DOM interaction)
+   │
+   ├── Tool: send_connection_request
+   ├── Tool: comment_on_post
+   ├── Tool: find_prospects
+   ├── Tool: update_profile
+   └── Tool: get_feed / search / etc.

@@ -1,0 +1,33 @@
+┌─────────────────────────────────────────────────────────┐
+│              ANTI-DETECTION STRATEGY                     │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  Timing                                                 │
+│  ├── Random delays: 3-12s between actions              │
+│  ├── Max 20-30 actions/hour                            │
+│  ├── Max 100 actions/day                               │
+│  ├── Don't run 24/7 (use schedules)                    │
+│  └── Add 2-5 min gaps between batches                  │
+│                                                         │
+│  Browser                                                │
+│  ├── Use headed mode (NOT headless)                    │
+│  ├── Stealth plugin enabled                            │
+│  ├── Realistic viewport & user agent                   │
+│  ├── Disable webdriver flag                            │
+│  └── Use residential proxy (not datacenter)            │
+│                                                         │
+│  Behavior                                               │
+│  ├── Random scroll between actions                     │
+│  ├── Variable typing speed                             │
+│  ├── Mouse movements (not teleport)                    │
+│  ├── View profiles before connecting                   │
+│  └── Mix actions (don't just connect 50x)              │
+│                                                         │
+│  Account Safety                                         │
+│  ├── Warm up new accounts (2 weeks normal use)         │
+│  ├── Use aged accounts (>6 months)                     │
+│  ├── Don't change IP/location frequently               │
+│  ├── Enable 2FA (shows trust)                          │
+│  └── Monitor for CAPTCHA/checkpoints                   │
+│                                                         │
+└─────────────────────────────────────────────────────────┘

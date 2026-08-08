@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "node",
+      "args": ["/path/to/linkedin-mcp/build/index.js"],
+      "env": {
+        "LINKEDIN_EMAIL": "your@email.com",
+        "LINKEDIN_PASSWORD": "your_password",
+        "SESSION_DIR": "./sessions",
+        "MAX_ACTIONS_PER_HOUR": "20",
+        "MIN_DELAY_MS": "5000",
+        "MAX_DELAY_MS": "15000"
+      }
+    }
+  }
+}

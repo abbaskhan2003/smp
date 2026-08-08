@@ -1,0 +1,17 @@
+node_modules/
+build/
+
+# Browser profile — contains live LinkedIn session cookies. Never commit.
+sessions/
+
+# Rate limiter state and action log
+data/
+
+.env
+.env.local
+
+*.log
+npm-debug.log*
+
+.DS_Store
+Thumbs.db

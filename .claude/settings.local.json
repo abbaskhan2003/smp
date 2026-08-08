@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(Set-Location \"D:\\\\Linkedin MCP\"; & \".\\\\node_modules\\\\.bin\\\\tsc.cmd\" --noEmit; Write-Output \"EXIT=$LASTEXITCODE\")",
+      "PowerShell(npm ls *)",
+      "PowerShell(node \"C:\\\\Users\\\\OMEN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Linkedin-MCP\\\\f2c46a16-21bc-4cd5-9a8d-5b0f947a452e\\\\scratchpad\\\\smoke.mjs\")",
+      "PowerShell(Get-Content *)",
+      "PowerShell(node \"C:\\\\Users\\\\OMEN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Linkedin-MCP\\\\f2c46a16-21bc-4cd5-9a8d-5b0f947a452e\\\\scratchpad\\\\probe.mjs\")",
+      "PowerShell(Set-Location \"D:\\\\Linkedin MCP\"; node \"C:\\\\Users\\\\OMEN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Linkedin-MCP\\\\f2c46a16-21bc-4cd5-9a8d-5b0f947a452e\\\\scratchpad\\\\rl-test.mjs\" 2>&1; Write-Output \"EXIT=$LASTEXITCODE\")",
+      "PowerShell(Set-Location \"D:\\\\Linkedin MCP\"; & \".\\\\node_modules\\\\.bin\\\\tsc.cmd\"; Write-Output \"BUILD_EXIT=$LASTEXITCODE\"; node \"C:\\\\Users\\\\OMEN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Linkedin-MCP\\\\f2c46a16-21bc-4cd5-9a8d-5b0f947a452e\\\\scratchpad\\\\smoke.mjs\" 2>&1 | Select-String -Pattern \"OK|FAIL\" | Select-Object -First 6)",
+      "PowerShell(Set-Location \"D:\\\\Linkedin MCP\"; Write-Output \"--- ROOT ---\"; Get-ChildItem -Force -Name | Where-Object { $_ -ne \"node_modules\" }; Write-Output \"--- data/ ---\"; Get-ChildItem -Force data -Name -ErrorAction SilentlyContinue; Write-Output \"--- sessions/ ---\"; if \\(Test-Path sessions\\\\chrome-profile\\) { Write-Output \"chrome-profile exists \\(created by browser test\\)\" } else { Write-Output \"\\(empty\\)\" })"
+    ]
+  }
+}
